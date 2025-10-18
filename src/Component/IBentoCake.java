@@ -1,4 +1,4 @@
-package decorator.pattern;
+package Component;
 
 public interface IBentoCake {
     String getDescription();
