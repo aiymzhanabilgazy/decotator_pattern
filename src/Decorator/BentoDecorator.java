@@ -1,6 +1,8 @@
-package decorator.pattern;
+package Decorator;
 
-public class BentoDecorator implements IBentoCake{
+import Component.IBentoCake;
+
+public class BentoDecorator implements IBentoCake {
     private IBentoCake bentoCake;
 
     public BentoDecorator(IBentoCake bentoCake) {
